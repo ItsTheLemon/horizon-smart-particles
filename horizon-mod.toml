@@ -1,0 +1,32 @@
+id = "smart_particles"
+name = "Smart Particles"
+version = "1.16.0-horizon.2"
+authors = ["Andrew Chedid (original)", "ItsTheLemon (Horizon port)"]
+license = "MIT"
+# A native mod: Rust in src/, compiled by the launcher against the game build [native] pins.
+api = "0.2"
+side = "client"
+capabilities = ["registries"]
+ported_from = { id = "smart_particles", version = "1.16.0 (26.3 Fabric)", license = "MIT", url = "https://github.com/chedidandrew/Smart_Particles" }
+description = "Limits how many particles there are and drops the least important ones first. Unofficial Horizon port of Smart Particles by Andrew Chedid, https://github.com/chedidandrew/Smart_Particles."
+credits = "Original mod: Smart Particles by Andrew Chedid, https://modrinth.com/mod/smart-particles"
+homepage = "https://github.com/ItsTheLemon/horizon-smart-particles"
+
+[native]
+game = "26.4.1"
+horizon = "ee172b7b26ebc080a62d0914363e5e3c4de68c84"
+mixins = "4b21053b491513f3991272cca1898e39889de06c"
+
+# ParticleManagerMixin.smartparticles$enforceParticleLimit: `@Inject(method = "tick", at = @At("TAIL"))`
+# on ParticleEngine. Horizon's game calls `ParticleEngine::tick_tracking` (not replaceable) from
+# `Game::tick_particle_engine`; the injection goes right after that call.
+[[native.mixin]]
+id = "enforce_particle_limit"
+target = "horizon_client::game::render_tick::Game<'_>::tick_particle_engine"
+kind = "AFTER_CALL"
+selector = "self.particles.tick_tracking"
+ordinal = 0
+require = 1
+result = "()"
+helper = "src/mixins/enforce_particle_limit.rs"
+bindings = [{ name = "game", ty = "&mut Game<'_>", value = "&mut *self" }]
