@@ -14,6 +14,7 @@ A port of the Fabric mod [Smart Particles](https://modrinth.com/mod/smart-partic
 
 | Minecraft | Made for | Release | File |
 | --- | --- | --- | --- |
+| **26.4.1** | Horizon Nightly 2026-12-25 (`0342a42`) | [1.16.0-horizon.3](https://github.com/ItsTheLemon/horizon-smart-particles/releases/tag/v1.16.0-horizon.3) | [smart_particles-1.16.0-horizon.3.hmod](https://github.com/ItsTheLemon/horizon-smart-particles/releases/download/v1.16.0-horizon.3/smart_particles-1.16.0-horizon.3.hmod) |
 | **26.4.1** | Horizon Nightly 2026-12-24 (`ee172b7`) | [1.16.0-horizon.2](https://github.com/ItsTheLemon/horizon-smart-particles/releases/tag/v1.16.0-horizon.2) | [smart_particles-1.16.0-horizon.2.hmod](https://github.com/ItsTheLemon/horizon-smart-particles/releases/download/v1.16.0-horizon.2/smart_particles-1.16.0-horizon.2.hmod) |
 | **26.3** | Horizon Nightly 2026-12-20 (`c666da0`) | [1.16.0-26.3-horizon.2](https://github.com/ItsTheLemon/horizon-smart-particles/releases/tag/v1.16.0-26.3-horizon.2) | [smart_particles-1.16.0-26.3-horizon.2.hmod](https://github.com/ItsTheLemon/horizon-smart-particles/releases/download/v1.16.0-26.3-horizon.2/smart_particles-1.16.0-26.3-horizon.2.hmod) |
 
