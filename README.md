@@ -8,7 +8,7 @@ A port of the Fabric mod [Smart Particles](https://modrinth.com/mod/smart-partic
 
 **This is a 1:1 port, not a lookalike.** It is translated from the original mod's own source code, not a new mod inspired by it. The goal is that you get the same mod people play on Fabric: the same features, the same screens and the same settings. Anything that still differs is listed under [Differences from the Fabric mod](#differences-from-the-fabric-mod).
 
-![Campfire smoke within the limit](screenshots/campfires.jpg)
+![The same burst of particles without the mod and with a limit of 150 (the limit starts at 5000)](screenshots/compare.gif)
 
 ## Download
 
@@ -49,6 +49,9 @@ Smart Particles sets a limit on how many can exist at once. When there are too m
 ## Screenshots
 
 Taken in game with this port, on Minecraft 26.4.1.
+
+![Without the mod, and with the limit set to 150](screenshots/compare.jpg)
+*Without the mod, and with the limit set to 150*
 
 ![The settings screen](screenshots/config.jpg)
 *The settings screen*
